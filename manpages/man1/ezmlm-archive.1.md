@@ -136,7 +136,7 @@ process the archive in multiple subsets, starting with e.g. the first
 100,000, then the next, and so on.
 
 # SEE ALSO
-[ezmlm-cgi(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-cgi.1),
-[ezmlm-idx(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-idx.1),
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-send.1),
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm-cgi(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-cgi.1),
+[ezmlm-idx(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-idx.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-send.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

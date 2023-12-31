@@ -19,9 +19,9 @@ WARNING: *mbox* should be an absolute pathname. Otherwise it will be
 relative to the directory *dir*.
 
 # SEE ALSO
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
-[ezmlm-archive(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-archive.1),
-[ezmlm-idx(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-idx.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm-archive(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-archive.1),
+[ezmlm-idx(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-idx.1),
 #
 NOTES
 ezmlm-import

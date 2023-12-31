@@ -79,13 +79,13 @@ Place an invocation of **ezmlm-request** in *dir**/manager*** anywhere
 before the **ezmlm-manage(1)** line.
 
 Alternatively, set up *dir**/request*** with an invocation of
-**ezmlm-request**. Make a link from *\~/.qmail-list-request* to this
+**ezmlm-request**. Make a link from *~/.qmail-list-request* to this
 file.
 
 For the global interface, place **/path/ezmlm-request -f *config* dir**
-into a file. Link *\~/.qmail-ezmlm* and *\~/.qmail-ezmlm-default* to
-this file. The latter allows **ezmlm-request** to handle its own bounces
-as well as to reply to messages to e.g. \`\`user-ezmlm-lists@listhost''.
+into a file. Link *~/.qmail-ezmlm* and *~/.qmail-ezmlm-default* to this
+file. The latter allows **ezmlm-request** to handle its own bounces as
+well as to reply to messages to e.g. \`\`user-ezmlm-lists@listhost''.
 Create *dir**/outlocal*** with \`\`user-ezmlm'', *dir**/outhost*** with
 \`\`listhost'', *dir**/headerkeep*** with headers to keep or
 *dir**/headerremove*** with headers to be stripped (copy from a list),
@@ -161,11 +161,11 @@ construct legal messages that do not fit these assumptions.
 part or the entire message is base64 encoded.
 
 # SEE ALSO
-[ezmlm-get(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-get.1),
-[ezmlm-manage(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-manage.1),
+[ezmlm-get(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-get.1),
+[ezmlm-manage(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-manage.1),
 qmail-multi(1)
 qmail-queue(1)
-[ezmlm-queue(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-queue.1),
+[ezmlm-queue(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-queue.1),
 qmail-qmqpc(1)
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-send.1),
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-send.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

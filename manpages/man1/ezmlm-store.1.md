@@ -91,7 +91,7 @@ message. It rejects the message if there is already a **Mailing-List**
 field.
 
 **ezmlm-store** does not distribute bounce messages: if the environment
-variable **SENDER** is set, and is either empty or **#@\[\]**,
+variable **SENDER** is set, and is either empty or **\#@\[\]**,
 **ezmlm-store** rejects the message.
 
 **ezmlm-store** uses **ezmlm-queue**(1) to send messages.
@@ -198,13 +198,13 @@ If the code is \`\`Q'', outgoing messages are sent as
 encoded. Otherwise, text is sent as is.
 
 # SEE ALSO
-[ezmlm-clean(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-clean.1),
-[ezmlm-confirm(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-confirm.1),
-[ezmlm-manage(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-manage.1),
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-make.1),
-[ezmlm-moderate(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-moderate.1),
+[ezmlm-clean(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-clean.1),
+[ezmlm-confirm(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-confirm.1),
+[ezmlm-manage(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-manage.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-make.1),
+[ezmlm-moderate(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-moderate.1),
 qmail-multi(1)
 qmail-queue(1)
-[ezmlm-queue(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-queue.1),
+[ezmlm-queue(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-queue.1),
 qmail-qmqpc(1)
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

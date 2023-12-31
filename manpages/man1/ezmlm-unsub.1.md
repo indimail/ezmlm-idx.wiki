@@ -65,10 +65,10 @@ Display **ezmlm-unsub(1)** version information.
 Display **ezmlm-unsub(1)** version information.
 
 # SEE ALSO
-[ezmlm-list(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-list.1),
-[ezmlm-manage(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-manage.1),
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-make.1),
+[ezmlm-list(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-list.1),
+[ezmlm-manage(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-manage.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-make.1),
 ezmlm-receipt(1)
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-send.1),
-[ezmlm-sub(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-sub.1),
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-send.1),
+[ezmlm-sub(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-sub.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

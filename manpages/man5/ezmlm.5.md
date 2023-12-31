@@ -185,7 +185,7 @@ Alternatively, **ezmlm-cron** can be used:
       % ezmlm-cron -t 16:00 list@host digestcode
 
 **ezmlm-get** can also be run from the shell: To generate a digest to
-*list-digest@host* from the list housed in *\~joe/list*:
+*list-digest@host* from the list housed in *~joe/list*:
 
       % ezmlm-get ~joe/list
 
@@ -494,12 +494,12 @@ by special markers containing a list of flags. All of the lines in the
 text file following one section marker up to the next marker are output
 if all of the flags listed in the marker are set.
 
-The markers are written as **\<=FLAGS=>** and must be the only thing on
+The markers are written as **\<=FLAGS=\>** and must be the only thing on
 a line. The list of **FLAGS** may be empty, in which case the following
 section. Otherwise, it contains a list of flags that correspond to the
 **ezmlm-make** options, including both alpha and numeric options.
 
-For example, the section marker **\<=Bn=>** will only be output if
+For example, the section marker **\<=Bn=\>** will only be output if
 archive access is open (**-B**) and text editing is enabled (**-n**).
 
 ## TEXT/MESSAGES
@@ -594,7 +594,7 @@ move and be of the format
     List-ID: optional_text <unique_id.domain>
 
 This header would result from a *dir**/listid*** file containing
-\`\`optional_text \<unique_id.domain>''. See RFC 2919 at
+\`\`optional_text \<unique_id.domain\>''. See RFC 2919 at
 *http://www.ietf.org/rfc/rfc2919.txt* for more info.
 
 The first lines of *dir**/outlocal*** and *dir**/outhost*** give the
@@ -710,25 +710,25 @@ original **ezmlmrc** file was found. It is used to create alternate
 paths for text files.
 
 # SEE ALSO
-[ezmlm-archive(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-archive.1),
-[ezmlm-check(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-check.1),
-[ezmlm-checksub(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-checksub.1),
-[ezmlm-clean(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-clean.1),
-[ezmlm-gate(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-gate.1),
-[ezmlm-get(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-get.1),
-[ezmlm-idx(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-idx.1),
-[ezmlm-issubn(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-issubn.1),
-[ezmlm-list(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-list.1),
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-make.1),
-[ezmlm-manage(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-manage.1),
-[ezmlm-moderate(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-moderate.1),
-[ezmlm-request(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-request.1),
-[ezmlm-return(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-return.1),
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-send.1),
-[ezmlm-store(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-store.1),
-[ezmlm-sub(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-sub.1),
-[ezmlm-tstdig(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-tstdig.1),
-[ezmlm-unsub(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-unsub.1),
-[ezmlm-warn(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-warn.1),
-[ezmlm-weed(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-weed.1),
+[ezmlm-archive(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-archive.1),
+[ezmlm-check(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-check.1),
+[ezmlm-checksub(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-checksub.1),
+[ezmlm-clean(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-clean.1),
+[ezmlm-gate(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-gate.1),
+[ezmlm-get(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-get.1),
+[ezmlm-idx(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-idx.1),
+[ezmlm-issubn(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-issubn.1),
+[ezmlm-list(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-list.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-make.1),
+[ezmlm-manage(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-manage.1),
+[ezmlm-moderate(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-moderate.1),
+[ezmlm-request(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-request.1),
+[ezmlm-return(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-return.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-send.1),
+[ezmlm-store(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-store.1),
+[ezmlm-sub(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-sub.1),
+[ezmlm-tstdig(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-tstdig.1),
+[ezmlm-unsub(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-unsub.1),
+[ezmlm-warn(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-warn.1),
+[ezmlm-weed(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-weed.1),
 dot-qmail(5)

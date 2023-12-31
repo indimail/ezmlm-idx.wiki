@@ -31,6 +31,6 @@ variables normally supplied by qmail are not available.
 Do not list subscribers.
 
 # SEE ALSO
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),
 qmail(7)
 qmail-inject(8)

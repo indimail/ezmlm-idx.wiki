@@ -105,7 +105,7 @@ one per line in */etc/indimail/control**/qmqpservers*** will be tried in
 order.
 
 **ezmlm-send** does not distribute bounce messages: if the environment
-variable **SENDER** is set, and is either empty or **#@\[\]**,
+variable **SENDER** is set, and is either empty or **\#@\[\]**,
 **ezmlm-send** rejects the message.
 
 # OPTIONS
@@ -215,15 +215,15 @@ Since the MIME parser doesn't decode inner MIME layers of a
 be applied to the outer MIME layer only.
 
 # SEE ALSO
-[ezmlm-get(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-get.1),
-[ezmlm-idx(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-idx.1),
-[ezmlm-manage(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-manage.1),
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-make.1),
-[ezmlm-sub(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-sub.1),
-[ezmlm-unsub(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-unsub.1),
-[ezmlm-reject(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-reject.1),
+[ezmlm-get(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-get.1),
+[ezmlm-idx(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-idx.1),
+[ezmlm-manage(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-manage.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-make.1),
+[ezmlm-sub(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-sub.1),
+[ezmlm-unsub(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-unsub.1),
+[ezmlm-reject(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-reject.1),
 qmail-multi(1)
 qmail-queue(1)
-[ezmlm-queue(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-queue.1),
+[ezmlm-queue(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-queue.1),
 qmail-qmqpc(1)
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

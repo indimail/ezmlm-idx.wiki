@@ -31,7 +31,7 @@ only if the condition is met. A file is automatically closed when a new
 file is opened. Opening a file overwrites any preexisting file with that
 name. Tags are:
 
-**\</filename#aI/>**  
+**\</filename#aI/\>**  
 The following text will be copied to *dir**/filename*** if the options
 specified after the \`\`#'' are active, in this case *archived* and not
 *indexed*. Any number of flags can be specified. This is used to adapt
@@ -44,30 +44,30 @@ contents. For all letter switches (except **-cCvV**), upper and lower
 case tags are opposite and mutually exclusive. Thus, if **-g** is
 specified, **-G** is not set and if **-G** is set, **-g** is not.
 
-The tag **#E** has special meaning. It is false if the list is being
+The tag **\#E** has special meaning. It is false if the list is being
 edited, e.g. **ezmlm-make** **-e** or **+**, but true if switches
 **-ee** or **-++** are used, or if **ezmlm-make** *local* is specified.
 Thus, for normal edits with unchanged list name, the files tagged with
-**#E** are not overwritten (preserving manual customizations), but if
+**\#E** are not overwritten (preserving manual customizations), but if
 the list name changes or if explicitly specified by **-ee** or **-++**
-the **#E** switch is ignored.
+the **\#E** switch is ignored.
 
-**\</filename#5^i/>**  
+**\</filename#5^i/\>**  
 This is an alternative way of specifying \`\`if switch -5 is specified
 and the -i switch is not specified''. \`\`^'' is used as \`\`not''.
 
-**\</-filename#eA/>**  
+**\</-filename#eA/\>**  
 *dir**/filename*** will be erased, if the options after the \`\`#'' are
 active, in this case *not archived* and *edit*. An alternative to
 specify that a flag, e.g. \`\`4'' should not be active is to use
 \`\`^4''.
 
-**\</+directory#aI/>**  
+**\</+directory#aI/\>**  
 The directory \`\`directory'' is created if the flags specified are
 active, in this case *archived* and not *indexed*. If no flags are
 specified, the \`\`#'' can be omitted.
 
-**\</:link/directory#aI/>**  
+**\</:link/directory#aI/\>**  
 **dot*-link*** is symlinked to *dir/directory* if the flags specified
 are active, in this case *archived* and not *indexed*. If no flags are
 specified, the \`\`#'' can be omitted.
@@ -339,18 +339,18 @@ subscription moderation with the **-s** switch.
 for remote administration with the **-r** switch.
 
 # SEE ALSO
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
-[ezmlm-checksub(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-checksub.1),
-[ezmlm-clean(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-clean.1),
-[ezmlm-gate(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-gate.1),
-[ezmlm-get(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-get.1),
-[ezmlm-issubn(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-issubn.1),
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-make.1),
-[ezmlm-manage(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-manage.1),
-[ezmlm-moderate(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-moderate.1),
-[ezmlm-request(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-request.1),
-[ezmlm-return(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-return.1),
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-send.1),
-[ezmlm-store(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-store.1),
-[ezmlm-tstdig(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-tstdig.1),
-[ezmlm-warn(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-warn.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm-checksub(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-checksub.1),
+[ezmlm-clean(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-clean.1),
+[ezmlm-gate(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-gate.1),
+[ezmlm-get(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-get.1),
+[ezmlm-issubn(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-issubn.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-make.1),
+[ezmlm-manage(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-manage.1),
+[ezmlm-moderate(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-moderate.1),
+[ezmlm-request(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-request.1),
+[ezmlm-return(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-return.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-send.1),
+[ezmlm-store(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-store.1),
+[ezmlm-tstdig(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-tstdig.1),
+[ezmlm-warn(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-warn.1),

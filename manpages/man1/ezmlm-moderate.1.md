@@ -34,7 +34,7 @@ argument.
 **ezmlm-moderate** does not bother to correctly set sender.
 **ezmlm-send(1)** doesn't care, and any other program that might be used
 can parse the sender from the first line of the message, which is always
-*Return-Path: \<address@host.domain>* as build from SENDER originally
+*Return-Path: \<address@host.domain\>* as build from SENDER originally
 passed to **ezmlm-store(1)**.
 
 If the message is rejected, an optional moderator comment is copied into
@@ -80,7 +80,7 @@ field.
 
 **ezmlm-moderate** does not distribute bounce messages: if the
 environment variable **SENDER** is set, and is either empty or
-**#@\[\]**, **ezmlm-moderate** rejects the message.
+**\#@\[\]**, **ezmlm-moderate** rejects the message.
 
 **ezmlm-moderate** uses **ezmlm-queue**(1) to send messages.
 **ezmlm-moderate** sets environment variables from
@@ -123,12 +123,12 @@ code. If the code is \`\`Q'', outgoing messages are sent as
 encoded. Otherwise, text is sent as is.
 
 # SEE ALSO
-[ezmlm-clean(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-clean.1),
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-make.1),
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-send.1),
-[ezmlm-store(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-store.1),
+[ezmlm-clean(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-clean.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-make.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-send.1),
+[ezmlm-store(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-store.1),
 qmail-multi(1)
 qmail-queue(1)
-[ezmlm-queue(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-queue.1),
+[ezmlm-queue(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-queue.1),
 qmail-qmqpc(1)
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

@@ -71,7 +71,7 @@ digests:
 
        ezmlm-make -d ~joe/SOS ~joe/.qmail-sos joe-sos isp.net
 
-Typical use of **ezmlm-make** to change an existing list in \~joe/SOS to
+Typical use of **ezmlm-make** to change an existing list in ~joe/SOS to
 a message moderated list with remote administration, and enabling the
 remote administrator(s) to retrieve a subscriber list and to edit
 *dir**/text*** files (digest are still enabled):
@@ -452,7 +452,7 @@ security reasons, no periods are allowed anywhere in a tag. Any line
 with a \`\`#'' in position 1 is ignored, as is any text preceding the
 first tag.
 
-**\</filename#aI/>**  
+**\</filename#aI/\>**  
 The following text will be copied to *dir**/filename*** if the options
 specified after the \`\`#'' are active, in this case *archived* and not
 *indexed*. Any number of flags can be specified. This is used to adapt
@@ -470,16 +470,16 @@ evaluates to false if the file already exists, true if it does not.
 Thus, files using this condition are not overwritten when editing. This
 is useful for files that you frequently customize manually.
 
-**\</-filename#eA/>**  
+**\</-filename#eA/\>**  
 *dir**/filename*** will be erased, if the options after the \`\`#'' are
 active, in this case *not archived* and *edit*.
 
-**\</+directory#aI/>**  
+**\</+directory#aI/\>**  
 The directory \`\`directory'' is created if the flags specified are
 active, in this case *archived* and not *indexed*. If no flags are
 specified, the \`\`#'' can be omitted.
 
-**\</:link/directory#aI/>**  
+**\</:link/directory#aI/\>**  
 **dot*-link*** is symlinked to *dir/directory* if the flags specified
 are active, in this case *archived* and not *indexed*. If no flags are
 specified, the \`\`#'' can be omitted.
@@ -537,12 +537,12 @@ us-ascii codes.
 be truncated at the NUL). This needs to be fixed to make it 8-bit clean.
 
 # SEE ALSO
-[ezmlm-clean(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-clean.1),
-[ezmlm-get(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-get.1),
-[ezmlm-manage(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-manage.1),
-[ezmlm-moderate(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-moderate.1),
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-send.1),
-[ezmlm-store(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-store.1),
-[ezmlm-sub(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-sub.1),
-[ezmlm-unsub(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-unsub.1),
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm-clean(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-clean.1),
+[ezmlm-get(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-get.1),
+[ezmlm-manage(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-manage.1),
+[ezmlm-moderate(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-moderate.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-send.1),
+[ezmlm-store(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-store.1),
+[ezmlm-sub(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-sub.1),
+[ezmlm-unsub(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-unsub.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

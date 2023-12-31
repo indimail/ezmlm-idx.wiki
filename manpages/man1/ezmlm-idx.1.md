@@ -40,7 +40,7 @@ Use the \`\`Date:'' header for date information, rather than the top
 \`\`Received:'' header. This is unreliable, but useful when messages
 have been transferred from another type of archive by mailing them to
 ezmlm. **ezmlm-idx** converts dates with two-digit years \`\`xx'' to
-19xx if xx is >= 70. Otherwise, 20xx is assumed.
+19xx if xx is \>= 70. Otherwise, 20xx is assumed.
 
 **-D**  
 (Default.) Use the \`\`Received:'' header, not the \`\`Date:'' header.
@@ -64,7 +64,7 @@ Display **ezmlm-idx** version info.
 Display **ezmlm-idx** version info.
 
 # SEE ALSO
-[ezmlm-archive(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-archive.1),
-[ezmlm-get(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-get.1),
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-send.1),
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm-archive(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-archive.1),
+[ezmlm-get(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-get.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-send.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

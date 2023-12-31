@@ -38,7 +38,7 @@ set up *majordomo**@***list.com:**
     ezmlm-make -Cezmlmglrc ~/domo ~/.qmail-majordomo majordomo list.com
 
 # SEE ALSO
-[ezmlm-glconf(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-glconf.1),
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-make.1),
-[ezmlm-request(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-request.1),
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm-glconf(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-glconf.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-make.1),
+[ezmlm-request(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-request.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

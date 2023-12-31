@@ -88,8 +88,8 @@ one by one, by simply adding them to 'addl'.
 
 # SEE ALSO
 dot-qmail(5)
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
-[ezmlm-issubn(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-issubn.1),
-[ezmlm-reject(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-reject.1),
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-send.1),
-[ezmlm-store(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-store.1)
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm-issubn(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-issubn.1),
+[ezmlm-reject(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-reject.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-send.1),
+[ezmlm-store(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-store.1)

@@ -11,7 +11,7 @@ ezmlm-dispatch - Dispatch an email to other ezmlm programs
 **ezmlm-dispatch** is used in a *.qmail-default* file to handle delivery
 to multiple mailing lists in a directory. It assumes each list has been
 created in a directory of the same name as the list's local name. It
-examines the value of *$DEFAULT* set by **qmail-local** to determine
+examines the value of *\$DEFAULT* set by **qmail-local** to determine
 which list the message is destined to, and what file within the list
 directory is to control the message delivery.
 
@@ -28,7 +28,7 @@ directory is to control the message delivery.
 >     LIST-*	LIST/manager
 
 If the optional *list* argument is present, it names the list, and
-*$DEFAULT* is only examined for what file is to control the delivery.
+*\$DEFAULT* is only examined for what file is to control the delivery.
 This can be used to have **ezmlm-dispatch** control the operations of a
 single list.
 
@@ -56,13 +56,13 @@ Display **ezmlm-dispatch** version information.
 the programs it executes, or zero otherwise.
 
 # SEE ALSO
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-make.1),
-[ezmlm-manage(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-manage.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-make.1),
+[ezmlm-manage(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-manage.1),
 qmail-multi(1)
 qmail-queue(1)
-[ezmlm-queue(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-queue.1),
+[ezmlm-queue(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-queue.1),
 qmail-qmqpc(1)
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-send.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-send.1),
 #
 CAVEATS
 Unlike
@@ -191,11 +191,11 @@ ezmlm-dispatch
 does
 not
 set
-$EXT
-$EXT2
-$EXT3
+\$EXT
+\$EXT2
+\$EXT3
 or
-$EXT4
+\$EXT4
 as
 qmail-local
 does

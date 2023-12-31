@@ -32,7 +32,7 @@ argument.
 **ezmlm-confirm** does not bother to correctly set sender.
 **ezmlm-send(1)** doesn't care, and any other program that might be used
 can parse the sender from the first line of the message, which is always
-*Return-Path: \<address@host.domain>* as build from SENDER originally
+*Return-Path: \<address@host.domain\>* as build from SENDER originally
 passed to **ezmlm-store(1)**.
 
 Once the message has been successfully accepted or discarded, it is
@@ -50,7 +50,7 @@ field.
 
 **ezmlm-confirm** does not distribute bounce messages: if the
 environment variable **SENDER** is set, and is either empty or
-**#@\[\]**, **ezmlm-confirm** rejects the message.
+**\#@\[\]**, **ezmlm-confirm** rejects the message.
 
 # OPTIONS
 
@@ -73,9 +73,9 @@ code. If the code is \`\`Q'', outgoing messages are sent as
 encoded. Otherwise, text is sent as is.
 
 # SEE ALSO
-[ezmlm-moderate(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-moderate.1),
-[ezmlm-clean(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-clean.1),
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-make.1),
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-send.1),
-[ezmlm-store(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-store.1),
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
+[ezmlm-moderate(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-moderate.1),
+[ezmlm-clean(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-clean.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-make.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-send.1),
+[ezmlm-store(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-store.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

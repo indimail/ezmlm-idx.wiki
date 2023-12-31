@@ -133,15 +133,15 @@ lists even when normally using **ezmlm-split** and local subscriber
 databases.
 
 # SEE ALSO
-[ezmlm-list(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-list.1),
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-make.1),
-[ezmlm-manage(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-manage.1),
-[ezmlm-sub(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-sub.1),
-[ezmlm-unsub(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-unsub.1),
+[ezmlm-list(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-list.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-make.1),
+[ezmlm-manage(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-manage.1),
+[ezmlm-sub(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-sub.1),
+[ezmlm-unsub(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-unsub.1),
 qmail-multi(1)
 qmail-queue(1)
-[ezmlm-queue(1)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm-queue.1),
+[ezmlm-queue(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-queue.1),
 qmail-qmqpc(1)
-[ezmlm(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlm.5),
-[ezmlmrc(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlmrc.5),
-[ezmlmsubrc(5)](https://github.com/mbhangui/ezmlm-idx/wiki/ezmlmsubrc.5),
+[ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),
+[ezmlmrc(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlmrc.5),
+[ezmlmsubrc(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlmsubrc.5),
