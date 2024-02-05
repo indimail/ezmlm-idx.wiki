@@ -19,12 +19,9 @@ used to configure **qmail-qmqpc**(8), **qmail-multi**(8) or
 additional environment variables. See **envdir**(8) for more
 information.
 
-**qmail-multi**(8) uses **QUEUE_BASE**, **QUEUE_START** and
-**QUEUE_COUNT** to use indimail-mta's multi-queue environment in
-/var/indimail/queue directory.
-
-**qmail-queue**(8) uses **QUEUEDIR**, else it will use the default queue
-/var/indimail/queue.
+**qmail-multi**(8) and **qmail-queue**(8) uses **QUEUE_BASE**,
+**QUEUE_START** and **QUEUE_COUNT** to use indimail-mta's multi-queue
+architecture in /var/indimail/queue directory.
 
 **qmail-qmqpc**(8) uses **PORT_QMQP**, **OUTGOINGIP**, **CONTROLDIR**
 environment variables.
@@ -42,11 +39,8 @@ Following programs use **ezmlm-queue**(1).
 **ezmlm-request**(1), **ezmlm-send**(1), **ezmlm-split**(1),
 **ezmlm-store**(1), **ezmlm-warn**(1)
 
-The above programs use */etc/indimail/ezmlm/global_vars*. Environment
-variables in this directory can be used for setting queue related
-environment variables required by qmail-multi, qmail-queue, qmail-qmqpc
-or any other downstream programs that get invoked by calling
-ezmlm-queue.
+The above programs too can use */etc/indimail/ezmlm/global_vars*. You
+can set environment variables for these programs in this directory.
 
 You can make the above program to use a different program instead of
 **ezmlm-queue**(1), by setting **EZMLMQUEUE** or **QMAILQUEUE**

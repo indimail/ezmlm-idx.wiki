@@ -97,12 +97,11 @@ been implemented by popular demand. Use at your own peril.
 
 **ezmlm-send** uses **ezmlm-queue**(1) to send messages. **ezmlm-send**
 sets environment variables from /etc/indimail/ezmlm/global_vars. This
-can be used to set queue related variables for **ezmlm-queue**
+can be used to set queue related variables for **ezmlm-queue**(1).
 
-If */etc/indimail/control**/qmqpservers*** exists, **ezmlm-send will
-use** **qmail-qmqpc(1)** to send messages. Server IP addresses listed
-one per line in */etc/indimail/control**/qmqpservers*** will be tried in
-order.
+If */etc/indimail/control/qmqpservers* exists, **ezmlm-send will use**
+**qmail-qmqpc(1)** to send messages. Server IP addresses listed one per
+line in */etc/indimail/control**/qmqpservers*** will be tried in order.
 
 **ezmlm-send** does not distribute bounce messages: if the environment
 variable **SENDER** is set, and is either empty or **\#@\[\]**,
