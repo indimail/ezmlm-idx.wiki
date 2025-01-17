@@ -43,8 +43,11 @@ SQL sublist.
 
 **ezmlm-split** uses **ezmlm-queue**(1) to send messages.
 **ezmlm-split** sets environment variables from
-/etc/indimail/ezmlm/global_vars. This can be used to set queue related
-variables for **ezmlm-queue**
+*/etc/indimail/ezmlm/global_vars*. This can be used to set queue related
+variables for **ezmlm-queue**. If */etc/indimail/ezmlm/global_vars
+exists*, existing environment variables are cleared except for
+**EZMLM_ETC**, **EZMLMQUEUE**, **QMAILQUEUE**. The clearing/setting of
+environment variables is done like how **envdir**(1) works.
 
 If */etc/indimail/control**/qmqpservers*** exists, **ezmlm-split will
 use** **qmail-qmqpc(1)** to send messages. Server IP addresses listed
@@ -63,7 +66,7 @@ the address to which the request would have been forwarded in normal
 operation. This is used to process a set of existing addresses into a
 set of address collections, one per sublist. The output can be sorted
 and easily processed into a set of files, one per sublist containing the
-addresses that sublist handles.
+addresses that sublist handles,
 
 # SPLIT LIST SETUP
 
@@ -144,4 +147,5 @@ qmail-queue(1)
 qmail-qmqpc(1)
 [ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),
 [ezmlmrc(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlmrc.5),
+envdir(8)
 [ezmlmsubrc(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlmsubrc.5),

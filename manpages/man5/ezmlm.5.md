@@ -539,7 +539,7 @@ If dir**/headerreject** exists, and the **ezmlm-reject** *dir* argument
 is specified, messages containing any of the listed headers are
 rejected.
 
-If dir**/mimekeep** exists, **ezmlm-send** removes parts except those
+If dir**/mimekeep exists,** **ezmlm-send** removes parts except those
 with corresponding content-types from composite MIME messages.
 Otherwise, if *dir**/mimeremove*** exists, **ezmlm-send** removes parts
 with the corresponding content-types. If the **ezmlm-reject** *dir*

@@ -96,8 +96,12 @@ been implemented by popular demand. Use at your own peril.
 *dir**/headeradd*** with substitution to achieve the same goal.
 
 **ezmlm-send** uses **ezmlm-queue**(1) to send messages. **ezmlm-send**
-sets environment variables from /etc/indimail/ezmlm/global_vars. This
-can be used to set queue related variables for **ezmlm-queue**(1).
+sets environment variables from */etc/indimail/ezmlm/global_vars*. This
+can be used to set queue related variables for **ezmlm-queue**. If
+*/etc/indimail/ezmlm/global_vars exists*, existing environment variables
+are cleared except for **EZMLM_ETC**, **EZMLMQUEUE**, **QMAILQUEUE**.
+The clearing/setting of environment variables is done like how
+**envdir**(1) works.
 
 If */etc/indimail/control/qmqpservers* exists, **ezmlm-send will use**
 **qmail-qmqpc(1)** to send messages. Server IP addresses listed one per
@@ -112,9 +116,13 @@ variable **SENDER** is set, and is either empty or **\#@\[\]**,
 **-c**  
 No longer supported. Ignored for backwards compatibility.
 
+<!-- -->
+
 **-C**  
 No longer supported. Ignored for backwards compatibility. **ezmlm-send**
 has to parse the subscriber database.
+
+<!-- -->
 
 **-h header**  
 If the list is a sublist, i.e. *dir**/sublist*** exists, *header* is
@@ -124,8 +132,12 @@ that uses *header* rather than \`\`Mailing-List'' to identify messages
 from the list. Anything after the first colon (if present) in *header*
 is ignored.
 
+<!-- -->
+
 **-r**  
 Copy incoming \`\`Received:'' headers to the outgoing message.
+
+<!-- -->
 
 **-R**  
 (Default.) Do not copy incoming \`\`Received:'' headers, except the one
@@ -140,8 +152,12 @@ Pre-list \`\`Received:'' headers are of little interest to normal list
 subscribers. \`\`Received:'' headers are still copied to the archive and
 available to anyone from there for message tracking purposes.
 
+<!-- -->
+
 **-v**  
 Display **ezmlm-send** version information.
+
+<!-- -->
 
 **-V**  
 Display **ezmlm-send** version information.
@@ -225,4 +241,5 @@ qmail-multi(1)
 qmail-queue(1)
 [ezmlm-queue(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-queue.1),
 qmail-qmqpc(1)
+envdir(8)
 [ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

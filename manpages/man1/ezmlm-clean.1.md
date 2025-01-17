@@ -43,8 +43,11 @@ sender, before the file is removed. Messages in
 
 **ezmlm-clean** uses **ezmlm-queue**(1) to send messages.
 **ezmlm-clean** sets environment variables from
-/etc/indimail/ezmlm/global_vars. This can be used to set queue related
-variables for **ezmlm-queue**
+*/etc/indimail/ezmlm/global_vars*. This can be used to set queue related
+variables for **ezmlm-queue**. If */etc/indimail/ezmlm/global_vars
+exists*, existing environment variables are cleared except for
+**EZMLM_ETC**, **EZMLMQUEUE**, **QMAILQUEUE**. The clearing/setting of
+environment variables is done like how **envdir**(1) works.
 
 **ezmlm-clean** logs errors to the mail log. Re-delivery should be
 avoided by suffixing any *.qmail* line invoking **ezmlm-clean** with
@@ -100,4 +103,5 @@ qmail-qmqpc(1)
 qmail-multi(1)
 qmail-queue(1)
 [ezmlm-queue(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-queue.1),
+envdir(8)
 [ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),

@@ -180,7 +180,7 @@ specified. To make all switches sticky, i.e. only specify the ones
 changed from the previous setup, use **-+**. Command line arguments
 other than *dir* can be omitted. In the unlikely case where *dot* is
 changed, you must manually remove the old links. Mail can arrive at any
-time! For safe editing, turn on the sticky bit of the home directory
+time: For safe editing, turn on the sticky bit of the home directory
 before using the edit function, then turn it off again (see
 **dot-qmail(5)**). **ezmlmrc(5)** is set up so that most text files (and
 *DIR**/headeradd***, *DIR**/headerkeep***, and *DIR**/headerremove***)
@@ -238,7 +238,6 @@ be useful in some situations.
 sent to the subscription address.
 
 **-k**  
-
 **-K**  
 Ignored for backwards compatibility. The *dir**/deny/*** subscribers
 directory is always created to allow denying messages from selected
@@ -253,6 +252,8 @@ To add/remove blacklisted addresses:
     ezmlm-sub dir deny bad@host
 
     ezmlm-unsub dir deny bad@host
+
+<!-- -->
 
 **-l**  
 List subscribers. **ezmlm-make** sets up the list so that remote
@@ -280,6 +281,8 @@ To add/remove moderators:
     ezmlm-sub dir mod moderator@host
 
     ezmlm-unsub dir mod moderator@host
+
+<!-- -->
 
 **-M**  
 (Default.) Message posting is not moderated.
@@ -312,7 +315,6 @@ creation, remote administration, and archive retrieval by remote
 administrators, (if the list is configured with these options).
 
 **-q**  
-
 **-Q**  
 Ignored for backwards compatibility. The request address is always
 serviced. Commands sent in the subject to *local**-request@***host** are

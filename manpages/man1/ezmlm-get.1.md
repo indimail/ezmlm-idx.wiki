@@ -66,8 +66,12 @@ correct and create a \`\`List-ID:'' header by placing the contents after
 the text \`\`List-ID: ''.
 
 **ezmlm-get** uses **ezmlm-queue**(1) to send messages. **ezmlm-get**
-sets environment variables from /etc/indimail/ezmlm/global_vars. This
-can be used to set queue related variables for **ezmlm-queue**
+sets environment variables from */etc/indimail/ezmlm/global_vars*. This
+can be used to set queue related variables for **ezmlm-queue**. If
+*/etc/indimail/ezmlm/global_vars exists*, existing environment variables
+are cleared except for **EZMLM_ETC**, **EZMLMQUEUE**, **QMAILQUEUE**.
+The clearing/setting of environment variables is done like how
+**envdir**(1) works.
 
 If */etc/indimail/control**/qmqpservers*** exists, **ezmlm-get will
 use** **qmail-qmqpc(1)** to send messages. Server IP addresses listed
@@ -275,4 +279,5 @@ qmail-queue(1)
 [ezmlm-queue(1)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm-queue.1),
 qmail-qmqpc(1)
 [ezmlm(5)](https://github.com/indimail/ezmlm-idx/wiki/ezmlm.5),
+envdir(8)
 qmail-command(8)
